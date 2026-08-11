@@ -1,3 +1,4 @@
+// clang-format off
 #ifdef GEN_OMP_PROPERTY_ENUMS
   AllDataEnvironments,
   First_ = AllDataEnvironments,
@@ -114,3 +115,4 @@
   VariableCategory,
   Last_ = VariableCategory,
 #endif // GEN_OMP_MODIFIER_ENUMS
+   // clang-format on

@@ -1,3 +1,4 @@
+// clang-format off
 #ifdef GEN_OMP_CLAUSE_DESCRIPTORS
   {
     Clause::OMPC_aligned,
@@ -2368,3 +2369,4 @@
     ),
   },
 #endif // GEN_OMP_MODIFIER_DESCRIPTORS
+    // clang-format on
